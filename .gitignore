@@ -1,0 +1,53 @@
+# Python
+.venv/
+venv/
+backend/.venv/
+backend/venv/
+__pycache__/
+*.pyc
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+
+# Node / Vite
+node_modules/
+frontend/node_modules/
+dist/
+.vite/
+
+# OS / Editor
+.DS_Store
+Thumbs.db
+.idea/
+.vscode/
+
+# Local temp/cache
+.tmp/
+backend/.tmp/
+.npm-cache/
+frontend/.npm-cache/
+npm-debug.log*
+
+# Local config / secrets
+.env
+*.local
+.kenobi/user_mode.txt
+
+# Data (sensitive) + outputs
+data/
+reports/
+
+# Meeting recordings (keep out of git)
+docs/notes/**/*.mp3
+docs/notes/**/*.m4a
+docs/notes/**/*.wav
+docs/notes/**/*.mp4
+docs/notes/**/*.mov
+
+# SQLite databases / journals
+*.db
+*.db-wal
+*.db-shm
+
+# Preserve the original Kenobi template clone as a local backup.
+swm_kenobi/
